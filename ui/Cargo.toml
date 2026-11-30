@@ -1,0 +1,13 @@
+[package]
+name = "tars-ui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+async-channel = "2.5.0"
+gtk = { version = "0.11.5", package = "gtk4", features = ["v4_12"] }
+ksni = { version = "0.3.8", default-features = false, features = ["async-io", "blocking"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+toml = "1.2.3"
+whisper-rs = "0.16.0"

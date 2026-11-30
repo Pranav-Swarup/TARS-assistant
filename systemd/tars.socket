@@ -1,0 +1,9 @@
+[Unit]
+Description=TARS activation socket
+
+[Socket]
+ListenStream=%t/tars.sock
+SocketMode=0600
+
+[Install]
+WantedBy=sockets.target

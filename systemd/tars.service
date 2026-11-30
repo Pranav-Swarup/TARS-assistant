@@ -1,0 +1,12 @@
+[Unit]
+Description=TARS core
+Requires=tars.socket
+
+[Service]
+ExecStart=%h/.local/bin/tars daemon
+# a helper, not a hog: at most 2 cores and 1.5 GB, low CPU/disk priority
+Nice=10
+IOSchedulingClass=idle
+CPUQuota=200%
+MemoryMax=1500M
+TasksMax=256
